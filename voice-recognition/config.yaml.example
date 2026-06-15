@@ -1,0 +1,39 @@
+# 数据库配置
+database:
+  host: "localhost"
+  port: 3306
+  user: "voice_assistant"
+  password: "<YOUR_DB_PASSWORD>"
+  database: "voice_assistant"
+  pool_size: 3
+
+# LLM 配置
+llm:
+  provider: "deepseek"
+  deepseek:
+    api_key: "<YOUR_DEEPSEEK_API_KEY>"
+    base_url: "https://api.deepseek.com"
+    model: "deepseek-chat"
+    temperature: 0.7
+    max_tokens: 2048
+    timeout: 30
+
+# ASR 配置
+asr:
+  model_path: "/home/pi/models/vosk-model-cn-0.22"
+  sample_rate: 16000
+  device_index: null  # null 表示使用默认设备
+
+# 会话配置
+conversation:
+  max_context_tokens: 4096
+  max_history_messages: 50
+  default_persona_id: 1
+
+# 日志配置
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "/var/log/voice-assistant/voice-asr.log"
+  max_bytes: 10485760  # 10MB
+  backup_count: 5

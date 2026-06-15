@@ -1,0 +1,5 @@
+vosk>=0.3.45
+pyaudio>=0.2.13
+openai>=1.0.0
+mysql-connector-python>=8.0.33
+pyyaml>=6.0

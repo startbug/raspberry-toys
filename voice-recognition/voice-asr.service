@@ -1,0 +1,17 @@
+[Unit]
+Description=语音识别助手服务
+After=network.target mysql.service
+Wants=mysql.service
+
+[Service]
+Type=simple
+User=pi
+Group=pi
+WorkingDirectory=/home/pi/voice-recognition
+ExecStart=/home/pi/voice-recognition/venv/bin/python realtime_asr.py
+Restart=on-failure
+RestartSec=10
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

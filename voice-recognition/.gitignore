@@ -1,0 +1,37 @@
+# Python 编译文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# Vosk 模型文件
+models/
+*.zip
+
+# 敏感配置（使用 config.yaml.example 作为模板）
+config.yaml
+
+# 日志文件
+*.log
+logs/
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 分发与打包
+dist/
+build/
+*.egg-info/
